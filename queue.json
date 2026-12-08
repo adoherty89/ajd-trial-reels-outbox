@@ -1,0 +1,26 @@
+{
+  "about": "AdamJDCoaching trial reel queue. Trial reels only. Rules: Online Coaching Vault, 12 Content Engine/10 Trial Reels/00 — Trial reels (start here).md",
+  "account": "@adamjdcoaching",
+  "metricool_brand_id": "7982184",
+  "timezone": "Europe/London",
+  "statuses": "ready (waiting for its 24 hours) | scheduled (handed to Metricool) | posted | failed | held (do not post until Adam says)",
+  "items": [
+    {
+      "id": "2026-12-07-two-days-a-week",
+      "title": "Two days a week",
+      "piece": "R5",
+      "file": "videos/2026-12-07-two-days-a-week.mp4",
+      "url": "https://raw.githubusercontent.com/adoherty89/ajd-trial-reels-outbox/main/videos/2026-12-07-two-days-a-week.mp4",
+      "final_file_at": "2026-12-07T21:34:00+00:00",
+      "not_before": "2026-12-08T21:34:00+00:00",
+      "change": "4% zoom, HDR to standard colour (gamut only), near-silent sound bed",
+      "caption": "",
+      "status": "ready",
+      "scheduled_for": null,
+      "metricool_post_id": null,
+      "metricool_uuid": null,
+      "posted_at": null,
+      "note": "Pilot. First trial reel through the system."
+    }
+  ]
+}
